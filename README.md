@@ -51,8 +51,8 @@ engelleyebilir. En sağlıklı görüntüleme, dosyaların bir web sunucusu
 
 ## Yayın
 
-- GitHub: (repo linkini buraya ekleyin)
-- Netlify: (canlı site linkini buraya ekleyin)
+- GitHub:https://github.com/Fatmaozgul/fatma-todo-app
+- Netlify: funny-banoffee-d6fe92.netlify.app
 
 ## Hazırlayan
 
